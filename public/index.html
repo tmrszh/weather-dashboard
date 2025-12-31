@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather Dashboard</title>
+
+  <!-- Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Weather Dashboard</h1>
+      <p class="subtitle">Weather, news and currency data by city</p>
+    </header>
+
+    <section class="search">
+      <input id="cityInput" placeholder="Enter city (e.g. Almaty)" />
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Weather</h3>
+        <div id="weather"></div>
+      </div>
+
+      <div class="card">
+        <h3>News</h3>
+        <ul id="news"></ul>
+      </div>
+
+      <div class="card">
+        <h3>Currency (USD)</h3>
+        <div id="currency"></div>
+      </div>
+    </section>
+
+    <section class="map-section">
+      <h3>Location</h3>
+      <div id="map"></div>
+    </section>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
